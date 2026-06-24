@@ -12,6 +12,8 @@ cask "aside" do
     regex(/Aside[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
+  depends_on macos: :monterey
+
   app "Aside.app"
 
   zap trash: [
