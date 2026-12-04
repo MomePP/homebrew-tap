@@ -1,6 +1,6 @@
 cask "webhid-for-search" do
-  version "0.1.0"
-  sha256 "8b834590148430021f0aebce2e124a6547dcdf667997837ebec78d57e22c7f6d"
+  version "0.1.1"
+  sha256 "e12dc1b4ab00ccf576b84e4f5b320fd7c450910b49eb12cd1b4d1b82f31c96de"
 
   url "https://github.com/MomePP/webhid-for-search/releases/download/v#{version}/webhid-for-search-#{version}.zip"
   name "WebHID for Search"
